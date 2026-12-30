@@ -1,7 +1,5 @@
-<img src="./portada.svg" width="100%" alt="Augusto Salgado, estudiante de ciberseguridad y desarrollador web. Foco en backend, proyectos web en equipo, certificado eJPTv2. Villa María, Córdoba, Argentina.">
-
+<img src="./portada.svg" width="100%" alt="Augusto Salgado, estudiante de ciberseguridad y desarrollador web. Foco en backend, proyectos web en equipo. Villa María, Córdoba, Argentina.">
 <img src="./tecnologias.svg" width="100%" alt="Lenguajes: JavaScript, Python, Java, TypeScript, Bash. Frameworks: React, Next.js, Spring Boot, Tailwind CSS. Herramientas: Docker, Git, Vercel, Hostinger, Hack The Box">
-
 <a href="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/145057791"><img src="./certificacion.svg" width="100%" alt="Certificación eJPTv2: eLearnSecurity Junior Penetration Tester"></a>
 
 <p align="center">
@@ -13,6 +11,6 @@
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/augustosalgado/"><img src="./linkedin.svg" width="160" alt="LinkedIn"></a>
-<a href="mailto:augustocesarsalgado@pm.me"><img src="./correo.svg" width="160" alt="Correo"></a>
+<a href="https://linkedin.com/in/augustosalgado/"><img src="./linkedin.svg" width="180" alt="LinkedIn"></a>
+<a href="mailto:augustocesarsalgado@pm.me"><img src="./correo.svg" width="180" alt="Correo"></a>
 </p>
